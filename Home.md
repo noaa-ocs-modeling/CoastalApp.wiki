@@ -1,0 +1,2 @@
+CoastalApp is a framework for building coupled FORTRAN modeling applications utilizing the NOAA Environmental Modeling System (NEMS), the National Unified Operational Prediction Capability (NUOPC), and Unified Forecast System (UFS) best practices. 
+Supported models include [ADCIRC](https://github.com/adcirc/adcirc-cg), [SCHISM](https://github.com/schism-dev/schism), [NWM](https://github.com/noaa-ocs-modeling/nwm_public_nuopc), and [WW3](https://github.com/noaa-ocs-modeling/WW3).
